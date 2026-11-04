@@ -1,40 +1,47 @@
-# cybersecurity-risk-assessments
-Technical documentation and case studies focusing on NIST CSF, the principle of least privilege, and incident response analysis.
-# Data Leak Analysis & Risk Mitigation (NIST CSF Framework)
+# Data Leak Analysis & Risk Mitigation (NIST CSF)
 
-## 📌 Project Overview
-This project focuses on identifying, analyzing, and mitigating a data leak incident within an educational technology company. The goal was to apply the **Principle of Least Privilege (PoLP)** and use the **NIST Cybersecurity Framework (CSF)** to improve the organization's information privacy posture.
+> Part of my Google Cybersecurity Professional Certificate portfolio. The company and the incident are a simulated course scenario.
 
+## Project Overview
 
+This project analyzes a data leak at an educational technology company. I applied the **Principle of Least Privilege (PoLP)** and the **NIST Cybersecurity Framework (CSF)** to find the root causes and improve the company's information privacy.
 
-## 🛡️ Scenario
-An internal data leak occurred when a sales representative accidentally shared a link to an entire folder containing confidential business plans instead of just promotional materials. This incident happened because:
-- **Excessive Permissions:** A manager failed to revoke access after a meeting.
-- **Human Error:** The representative shared a folder link instead of a specific file link.
-- **Lack of Oversight:** The principle of least privilege was not strictly enforced.
+## Scenario
 
-## ⚙️ Methodology & Tools
-In this analysis, I utilized the following frameworks and standards:
-- **NIST CSF (Protect Function):** Focused on data security and protection against leaks.
-- **NIST SP 800-53 (AC-6):** Applied specific security controls related to the Principle of Least Privilege.
-- **Risk Assessment:** Evaluated the impact of unauthorized disclosure on information privacy.
+A sales representative accidentally shared a link to an entire folder of confidential business plans instead of only the promotional materials. Three things made this possible:
 
-## 📊 Analysis Steps (Data Leak Worksheet)
-The analysis was documented in a structured worksheet covering:
-1. **Issue Identification:** Analyzing the root causes of the leak.
-2. **Framework Review:** Studying NIST SP 800-53: AC-6 guidelines.
-3. **Recommendations:** Suggesting control enhancements like automated access expiration and employee awareness training.
-4. **Justification:** Explaining how these controls reduce the likelihood of future incidents.
+- **Excessive permissions:** a manager did not revoke access after a meeting.
+- **Human error:** the representative shared a folder link instead of a link to one file.
+- **Lack of oversight:** the principle of least privilege was not consistently enforced.
 
+## Methodology & Frameworks
 
+- **NIST CSF (Protect function):** data security and protection against leaks
+- **NIST SP 800-53 (AC-6):** security controls for the principle of least privilege
+- **Risk assessment:** impact of unauthorized disclosure on information privacy
 
-## 🗝️ Key Takeaways
-- **PoLP is Critical:** Security starts with giving users the minimum access they need.
-- **NIST Standards:** Following industry-standard frameworks ensures a structured and repeatable security process.
-- **Human Element:** Technical controls must be balanced with operational procedures and training.
+## Analysis Steps (Data Leak Worksheet)
 
-## 🚀 Skills Demonstrated
-- Cybersecurity Risk Assessment
-- Information Privacy Management
-- NIST Framework Implementation
-- Incident Analysis & Reporting
+1. **Issue identification:** analyze the root causes of the leak.
+2. **Framework review:** study the NIST SP 800-53 AC-6 guidance.
+3. **Recommendations:** suggest control improvements such as automated access expiration and employee awareness training.
+4. **Justification:** explain how these controls lower the likelihood of future incidents.
+
+## Key Takeaways
+
+- **Least privilege is critical:** give users the minimum access they need.
+- **Frameworks add structure:** industry standards make security work repeatable.
+- **People matter:** technical controls work best together with procedures and training.
+
+## Skills Demonstrated
+
+- Cybersecurity risk assessment
+- Information privacy management
+- Applying NIST frameworks
+- Incident analysis and reporting
+
+## Repository Contents
+
+| File | Description |
+| --- | --- |
+| [`NIST-CSF-Data-Leak-Analysis.pdf`](NIST-CSF-Data-Leak-Analysis.pdf) | Completed data leak worksheet |
